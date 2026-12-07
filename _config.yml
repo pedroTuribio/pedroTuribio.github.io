@@ -3,7 +3,7 @@ title: Pedro Carvalho | Engenharia de Software
 description: Portfólio e blog de Pedro Carvalho — estudante de Engenharia de Software em Palmas/TO. Projetos em Dart/Flutter, Python, C++ e JavaScript.
 author: pedroTuribio
 url: https://pedroturibio.github.io
-baseurl: /skills-github-pages
+baseurl: ""
 github_username: pedroTuribio
 social:
   github: pedroTuribio

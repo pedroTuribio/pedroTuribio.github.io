@@ -73,7 +73,7 @@ Sistema de monitoramento escrito em **C++**.
 
 Artigos recentes sobre minha jornada de aprendizado:
 
-- [Meu primeiro post no GitHub Pages](/skills-github-pages/2026/12/07/primeiro-post.html)
+- [Meu primeiro post no GitHub Pages](/2026/12/07/primeiro-post.html)
 - Conteúdos em breve sobre Flutter, Python e estrutura de dados.
 
 ---
